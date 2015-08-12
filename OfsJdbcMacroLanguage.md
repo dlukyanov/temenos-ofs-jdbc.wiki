@@ -73,6 +73,7 @@ When expression located outside SENDOFS+END operation:
     * or KEY is an index of the input parameter ( ex: ?3 = const 1 ) when you want to redefine input parameter for the next OFS based on last row of resultset columns.
 
 **functions**
+
 | **function** | **parameters** | **description** |
 |:-------------|:---------------|:----------------|
 | const        | literal value  | returns literal value specified after const function |
