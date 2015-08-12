@@ -13,7 +13,7 @@ The main target of this project is to provide a simple ability to create web ser
 
 
 ## Quick Start Web Service Based on T24 OFS Messages ##
-[QuickStartWebService](wiki/QuickStartWebService.md)
+[QuickStartWebService](QuickStartWebService.md)
 
 ## For java developers ##
 This driver is not full featured jdbc driver. There is no t24 metadata (no way to take it through OFS).
