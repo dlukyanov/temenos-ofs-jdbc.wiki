@@ -34,7 +34,7 @@ FILTER MATCHES "?{customer.status}" "1"
 **parameters**
 
 |1|customerId| |
-|:|:---------|:|
+|:-|:---------|:-|
 |2|taxId     | Customer tax number. Used if customerId is not provided. |
 |3|newTarget |New target for the customer|
 
