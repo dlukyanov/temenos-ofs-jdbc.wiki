@@ -13,10 +13,6 @@ The main target of this project is to provide a simple ability to create web ser
 
 
 ## Quick Start Web Service Based on T24 OFS Messages ##
-[QuickStartWebService](QuickStartWebService.md)
-
-[QuickStartWebService](QuickStartWebService)
-
 [[QuickStartWebService]]
 
 ## For java developers ##
