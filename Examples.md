@@ -32,6 +32,7 @@ FILTER MATCHES "?{customer.status}" "1"
 
 ### Multiple requests in one query ###
 **parameters**
+
 |1|customerId| |
 |:|:---------|:|
 |2|taxId     | Customer tax number. Used if customerId is not provided. |
