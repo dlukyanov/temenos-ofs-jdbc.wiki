@@ -5,7 +5,7 @@ The purpose of this guide is to get you started on creating and invoking a web s
   * java 1.5 or 1.6
   * [temenos-ofs-jdbc library](http://code.google.com/p/temenos-ofs-jdbc/downloads/list) (take last featured version)
   * [wso2 data services server](http://wso2.org/projects/data-services-server/java) (wso2dataservices-2.2.0.zip in my case)
-  * [TCClient libraries](TCClientLibraryList.md)
+  * [TCClient libraries](TCClientLibraryList)
 
 ## Installation ##
 
@@ -14,7 +14,7 @@ The purpose of this guide is to get you started on creating and invoking a web s
 /wso2/wso2dataservices-2.2
 ```
 
-**Put the following [TCClient libraries](TCClientLibraryList.md) into**
+**Put the following [TCClient libraries](TCClientLibraryList) into**
 ```
 /wso2/wso2dataservices-2.2/repository/components/lib
 ```
@@ -24,7 +24,7 @@ The purpose of this guide is to get you started on creating and invoking a web s
 /wso2/wso2dataservices-2.2/repository/components/lib
 ```
 
-**Create [channels.xml](ChannelsXml.md) file in**
+**Create [channels.xml](ChannelsXml) file in**
 ```
 /wso2/wso2dataservices-2.2/conf
 ```
@@ -77,7 +77,7 @@ Use admin/admin as default login/password to access admin console.
 ## Create T24 Web Service ##
 **Create T24 Web Service configuration**
 
-Create file [T24Test.dbs](Wso2DataServiceExample.md) somewhere on your local drive
+Create file [T24Test.dbs](Wso2DataServiceExample) somewhere on your local drive
 
 For example in /wso2 directory.
 

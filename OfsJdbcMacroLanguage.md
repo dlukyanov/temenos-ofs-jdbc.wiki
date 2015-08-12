@@ -1,6 +1,6 @@
 ## introduction ##
 
-[OFS](OFSSyntax.md) is a specific one line text string that gives a command to temenos t24 system to modify or select data.
+[OFS](OFSSyntax) is a specific one line text string that gives a command to temenos t24 system to modify or select data.
 
 Ofs-jdbc macro language  is a set of simple expressions that helps you to build your OFS query.
 
@@ -43,7 +43,7 @@ SELECT
 ### `<`definitions`>` ###
 | **keyword** | **meaning** |
 |:------------|:------------|
-| `<`OFS\_HEADER`>` | The OFS header (see [OFSSyntax](OFSSyntax.md)). could contain `<`INLINE\_MACRO`>` |
+| `<`OFS\_HEADER`>` | The OFS header (see [[OFSSyntax]]). could contain `<`INLINE\_MACRO`>` |
 | `<`INLINE\_MACRO`>` | ofs-jdbc expression quoted with {{ }} . example: {{setIfNull ?1 0}} |
 | `<`OFS\_COLUMN`>` | the name of the ofs query parameter. |
 | `<`EXPRESSION`>` | ofs-jdbc expression. |
@@ -77,7 +77,7 @@ When expression located outside SENDOFS+END operation:
 |:-------------|:---------------|:----------------|
 | const        | literal value  | returns literal value specified after const function |
 | set          | REF            | returns value of the REF-erenced parameter or column. see explanation above. |
-| decode       | REF  REPLACE\_WHAT REPLACE\_WITH REPLACE\_WHAT2 REPLACE\_WITH2 ... [DEFAULT](DEFAULT.md) | It's like an oracle sql function decode. it takes REF parameter and replaces it's value according to REPLACE\_WHAT REPLACE\_WITH pairs. If there is unpaired parameter DEFAULT, then it will be used in case when value was not replaced. |
+| decode       | REF  REPLACE\_WHAT REPLACE\_WITH REPLACE\_WHAT2 REPLACE\_WITH2 ... DEFAULT | It's like an oracle sql function decode. it takes REF parameter and replaces it's value according to REPLACE\_WHAT REPLACE\_WITH pairs. If there is unpaired parameter DEFAULT, then it will be used in case when value was not replaced. |
 | toCent       | REF            | returns value of the referenced column multiplied by 100. expected that REF parameter is a number. |
 | fromCent     | REF            | returns value of the referenced column divided by 100. expected that REF parameter is a number. |
 | split        | REF LENGTH     | splits the string into tokens by LENGTH. This function replaces a special character '**' in the KEY (on the left of =) with token index.**|
