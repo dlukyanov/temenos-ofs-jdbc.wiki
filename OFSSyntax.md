@@ -9,6 +9,7 @@ Here are basic parts of the OFS message:
 
 
 **where**
+
 | **part** | **meaning** |
 |:---------|:------------|
 | APPLICATION | T24 application (ex: CUSTOMER). This is something like a table in database |
@@ -39,6 +40,7 @@ through the version UA.NB.KL.K013.IMPORT
 In OFS with default settings some symbols are reserved and should be replaced with other symbols.
 
 **T24 symbol substitution**
+
 | **symbol** | **replaced by** |
 |:-----------|:----------------|
 | | '_'_|
