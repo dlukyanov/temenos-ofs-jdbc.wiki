@@ -6,7 +6,7 @@ You should use this file to configure T24 TCClient API.
 This file statically loaded during T24 libraries initialisation.
 
 Here is a simple channel.xml example:
-```
+```xml
 <?xml version="1.0" ?>
 <CHANNELS>
 	<CHANNEL>
