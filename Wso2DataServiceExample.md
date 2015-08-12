@@ -6,7 +6,7 @@ This is a simple [Data Service](http://wso2.org/downloads/data-services-server) 
 
 
 **`T24test.dbs`** file:
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <data name="T24Test" baseURI="http://my.namespace">
 <description>Test service</description>
