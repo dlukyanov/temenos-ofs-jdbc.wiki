@@ -3,7 +3,7 @@ The purpose of this guide is to get you started on creating and invoking a web s
 
 ## Prerequisites ##
   * java 1.5 or 1.6
-  * [temenos-ofs-jdbc library](http://code.google.com/p/temenos-ofs-jdbc/downloads/list) (take last featured version)
+  * [temenos-ofs-jdbc library](../../releases) (take last featured version)
   * [wso2 data services server](http://wso2.org/projects/data-services-server/java) (wso2dataservices-2.2.0.zip in my case)
   * [TCClient libraries](TCClientLibraryList)
 
