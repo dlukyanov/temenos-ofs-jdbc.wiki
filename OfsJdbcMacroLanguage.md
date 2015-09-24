@@ -81,7 +81,7 @@ When expression located outside SENDOFS+END operation:
 | decode       | REF  REPLACE\_WHAT REPLACE\_WITH REPLACE\_WHAT2 REPLACE\_WITH2 ... DEFAULT | It's like an oracle sql function decode. it takes REF parameter and replaces it's value according to REPLACE\_WHAT REPLACE\_WITH pairs. If there is unpaired parameter DEFAULT, then it will be used in case when value was not replaced. |
 | toCent       | REF            | returns value of the referenced column multiplied by 100. expected that REF parameter is a number. |
 | fromCent     | REF            | returns value of the referenced column divided by 100. expected that REF parameter is a number. |
-| split        | REF LENGTH     | splits the string into tokens by LENGTH. This function replaces a special character '**' in the KEY (on the left of =) with token index.**|
+| split        | REF LENGTH     | splits the string into tokens by LENGTH. This function replaces a special character '\*' in the KEY (on the left of =) with token index.**|
 | substr       | REF START LENGTH | returns LENGTH symbols of the REF-erenced parameter beginning ftom START character. if LENGTH = -1 then means end of the string. |
 | setIfNull    | REF NEWVALUE   | returns NEWVALUE if REF parameter is null or empty. |
 | USER         |                | returns user name defined as jdbc connection parameter |
